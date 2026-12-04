@@ -68,9 +68,15 @@ test('opens the TFT tool lazily and restores focus on Escape', async ({ page }) 
   await expect(dialog).toBeVisible();
   await expect(dialog.getByTitle('羁绊天梯解算器')).toHaveAttribute(
     'src', 'https://wp-i.github.io/tft-trait-atlas/');
+  await expect(page.locator('html')).toHaveCSS('overflow-y', 'hidden');
+  await expect(dialog).toHaveCSS('overflow-y', 'hidden');
+  expect(await dialog.evaluate((node) => node.scrollHeight - node.clientHeight)).toBeLessThanOrEqual(1);
+  expect(await dialog.evaluate((node) => node.scrollWidth - node.clientWidth)).toBeLessThanOrEqual(1);
+  await expect(dialog.getByText('羁绊天梯', { exact: true })).toHaveCSS('font-size', '12px');
   await page.keyboard.press('Escape');
   await expect(page.getByTitle('羁绊天梯解算器')).toHaveCount(0);
   await expect(trigger).toBeFocused();
+  await expect(page.locator('html')).not.toHaveCSS('overflow-y', 'hidden');
 });
 
 test('supports keyboard entry, focus, and bounded layout', async ({ browserName, page }) => {

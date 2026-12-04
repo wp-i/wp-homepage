@@ -27,12 +27,38 @@
 .projectsLink:hover .projectsLinkIcon,.projectsLinkPrimary:hover .projectsLinkIcon { transform:translate(.1rem,-.1rem); }
 .projectsLink:focus-visible,.projectsLinkPrimary:focus-visible { outline:2px solid var(--color-ink); outline-offset:.25rem; }
 button.projectsLink { border:0; background:transparent; font-family:inherit; text-align:left; cursor:pointer; }
-.projectsDialog { width:min(94vw,100rem); max-width:none; height:90dvh; max-height:none; padding:0; border:1px solid var(--color-line); background:var(--color-paper); color:var(--color-ink); }
+html:has(.projectsDialog:modal) { overflow:hidden; }
+.projectsDialog {
+  width:min(94vw,100rem);
+  max-width:none;
+  height:90dvh;
+  max-height:none;
+  padding:0;
+  overflow:hidden;
+  border:1px solid #34443e;
+  border-radius:.5rem;
+  background:#101c18;
+  color:#d6dfda;
+}
+.projectsDialog[open] { display:grid; grid-template-rows:auto minmax(0,1fr); grid-template-columns:minmax(0,1fr); }
 .projectsDialog::backdrop { background:rgb(0 0 0 / 65%); }
-.projectsDialogHeader { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1.5rem; min-height:4rem; padding:.65rem 1.2rem; font-size:.875rem; }
-.projectsDialogHeader > span { margin-right:auto; }
-.projectsDialogHeader button { min-height:2.75rem; padding:.5rem .75rem; background:var(--color-ink); color:var(--color-paper); border:0; cursor:pointer; }
-.projectsDialog iframe { display:block; width:100%; height:calc(100% - 4rem); border:0; }
+.projectsDialogHeader {
+  display:flex;
+  align-items:center;
+  gap:.25rem;
+  padding:0 .375rem 0 .875rem;
+  border-bottom:1px solid #2b3933;
+  font-size:.75rem;
+  line-height:1.4;
+}
+.projectsDialogHeader > span { min-width:0; margin-right:auto; }
+.projectsDialogHeader a,.projectsDialogHeader button { display:inline-flex; min-height:2.5rem; align-items:center; justify-content:center; color:inherit; }
+.projectsDialogHeader a { gap:.375rem; padding:0 .375rem; }
+.projectsDialogHeader a svg { width:.75rem; }
+.projectsDialogHeader button { min-width:2.5rem; padding:0; border:0; background:transparent; font-size:1.25rem; cursor:pointer; }
+.projectsDialogHeader :is(a,button):hover { background:#25352e; }
+.projectsDialogHeader :is(a,button):focus-visible { outline-offset:-3px; }
+.projectsDialog iframe { display:block; width:100%; height:100%; min-width:0; min-height:0; border:0; }
 @media(max-width:64rem) {
   .projectsItem { grid-template-columns:1.8rem minmax(0,1fr) minmax(0,1.4fr); }
   .projectsLinks { grid-column:3; flex-direction:row; flex-wrap:wrap; column-gap:1.2rem; }
@@ -49,7 +75,8 @@ button.projectsLink { border:0; background:transparent; font-family:inherit; tex
   .projectsMeta { margin-top:.2rem; margin-bottom:.65rem; }
   .projectsDescription { font-size:1rem; }
   .projectsDialog { width:100%; height:96dvh; }
-  .projectsDialogHeader { padding:.5rem; gap:.5rem; font-size:.75rem; }
+  .projectsDialogHeader a,.projectsDialogHeader button { min-height:2.75rem; }
+  .projectsDialogHeader button { min-width:2.75rem; }
 }
 @media(prefers-reduced-motion:reduce) {
   .projectsNumber,.projectsLinkIcon { transition:none; }

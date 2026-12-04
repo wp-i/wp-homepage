@@ -42,9 +42,11 @@ function ProjectDemo({ project }: Pick<ProjectProps, 'project'>) {
       }}>页内体验 <ArrowUpRight className={styles.projectsLinkIcon} /></button>
       <dialog ref={dialog} className={styles.projectsDialog} onClose={() => setDemoOpen(false)} aria-label="羁绊天梯在线体验">
         <div className={styles.projectsDialogHeader}>
-          <span>羁绊天梯 · 在线体验</span>
-          <a href={demoUrl} rel="noreferrer" target="_blank">新窗口打开 ↗</a>
-          <button type="button" onClick={() => dialog.current?.close()}>关闭 ✕</button>
+          <span>{project.chineseTitle}</span>
+          <a href={demoUrl} rel="noreferrer" target="_blank">新窗口打开 <ArrowUpRight /></a>
+          <button type="button" aria-label="关闭" title="关闭" onClick={() => dialog.current?.close()}>
+            <span aria-hidden="true">×</span>
+          </button>
         </div>
         {demoOpen && <iframe title="羁绊天梯解算器" src={demoUrl} allow="clipboard-write" referrerPolicy="no-referrer" />}
       </dialog>
