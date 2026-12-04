@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | [webArt](https://github.com/wp-i/webArt) | 工业化的高质量网页设计呈现 | [源码与说明](https://github.com/wp-i/webArt)，2026-09-08 |
 | [comment-vision-claw](https://github.com/wp-i/comment-vision-claw) | 关键词热评抓取、截图/PDF；本地依赖与登录；AI 仅解释假设 | [仓库](https://github.com/wp-i/comment-vision-claw)，2026-09-07 |
-| [tft-trait-atlas](https://github.com/wp-i/tft-trait-atlas) | 在线 8–11 人口多纹章解算器，可复制代码 | [在线页](https://wp-i.github.io/tft-trait-atlas/)，2026-09-07 |
+| [tft-trait-atlas](https://github.com/wp-i/tft-trait-atlas) | S19 多纹章与本局合奏解算，覆盖 8–11 人口，可复制小队代码 | [在线页](https://wp-i.github.io/tft-trait-atlas/) · [对应源码](https://github.com/wp-i/tft-trait-atlas/tree/d8608ab2f5edca7a33d92a8cffc1795e3101b106)，2026-12-05 |
 | [ai-now](https://github.com/wp-i/ai-now) | 直接展示不同方向的 AI 产出与作品所体现的边界 | [在线页](https://ai-now-cn-261113.wp9617.chatgpt.site/)，2026-11-23 |
 | [Reelink](https://github.com/wp-i/reelink) | Windows 本地二维码识别、影视更名预览与持久化撤销、自定义资源入口；无运行时 LLM/遥测；`0.1.9` 源码已公开，该版本暂无 Release 安装包 | [README](https://github.com/wp-i/reelink/blob/37feeebc1e97f6456d14e70c79d56a942d9a9577/README.md) 与 [功能约定](https://github.com/wp-i/reelink/blob/37feeebc1e97f6456d14e70c79d56a942d9a9577/docs/CONTRACT.md)，2026-09-28 |
 | [swordshield-notes](https://github.com/wp-i/swordshield-notes) | 早期版本；有 releases/tag `v0.1.0` 与 Windows x64 安装包 | [仓库](https://github.com/wp-i/swordshield-notes)，2026-09-07 |
