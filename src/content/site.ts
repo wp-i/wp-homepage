@@ -64,10 +64,10 @@ const projects: readonly Project[] = [
     slug: 'ai-now', title: 'ai-now', chineseTitle: 'AI 能力边界',
     category: '网页 × AI 科普', status: '可在线浏览',
     hook: '从真实产出，看 AI 现在能做到哪一步。',
-    description: '按图像、视频、声音、游戏和网页创作浏览近期 AI 作品。可以直接拖拽看同一张图怎么改、播放原片、试听音轨，或打开作者的游戏试玩。',
+    description: '按图像、视频、声音、游戏和网页创作浏览近期 AI 作品。拖动对照查看照片修复前后的细节，对齐播放原片和修复片段，也可以试听音轨或试玩游戏。',
     insight: '一张有说服力的图、一段能听出变化的声音，比模型排行榜更容易让人理解实际进展。每件作品都能回到原作者或原始发布。',
     boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
-    reviewedAt: '2026-11-23', sourceUrl: 'https://github.com/wp-i/ai-now',
+    reviewedAt: '2026-12-05', sourceUrl: 'https://github.com/wp-i/ai-now',
     links: [
       { label: '浏览网站', href: 'https://ai-now-cn-261113.wp9617.chatgpt.site/', primary: true },
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-now' },
@@ -103,10 +103,10 @@ const projects: readonly Project[] = [
   {
     slug: 'nodestitch', title: 'nodestitch', chineseTitle: '节点时间线', icon: 'projects/nodestitch.svg', platform: 'windows',
     category: '桌面 × 时间组织', status: '原型', hook: '把持续的计划，放回一条时间线。',
-    description: '用单轴节点组织持续任务，在一条线上保留顺序、历史和创建时间。',
+    description: '用单轴节点组织持续任务，在一条线上保留顺序、历史和创建时间。打开时间轴时直接定位到最新节点，输入内容后按回车即可添加。',
     insight: '持续计划的意义不只在于打勾，也在于看清它从哪里开始、如何推进。时间线为这种关系提供了空间。',
     boundary: '当前需从源码构建，尚无公开 Release 安装包；面向本地 Windows 场景。',
-    reviewedAt: '2026-09-07', sourceUrl: 'https://github.com/wp-i/nodestitch',
+    reviewedAt: '2026-12-05', sourceUrl: 'https://github.com/wp-i/nodestitch',
     links: [
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/nodestitch', primary: true },
       { label: '获取与使用', href: 'https://github.com/wp-i/nodestitch#readme' },
