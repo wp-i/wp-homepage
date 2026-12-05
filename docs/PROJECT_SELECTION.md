@@ -21,11 +21,11 @@
 
 | 项目 | 页面定位 | 事实依据（截至） |
 | --- | --- | --- |
-| [webArt](https://github.com/wp-i/webArt) | 工业化的高质量网页设计呈现 | [源码与说明](https://github.com/wp-i/webArt)，2026-09-08 |
+| [webArt](https://github.com/wp-i/webArt) | 六份网页展示与对应源码包，001 为正式准入基准 | [展示清单](https://github.com/wp-i/webArt/blob/280d1c8c8a582bec9233453a0bf84ebbaa1d59aa/public/showcase.json) · [准入清单](https://github.com/wp-i/webArt/blob/280d1c8c8a582bec9233453a0bf84ebbaa1d59aa/public/templates.json)，2026-12-05 |
 | [comment-vision-claw](https://github.com/wp-i/comment-vision-claw) | 关键词热评抓取、截图/PDF；本地依赖与登录；AI 仅解释假设 | [仓库](https://github.com/wp-i/comment-vision-claw)，2026-09-07 |
 | [tft-trait-atlas](https://github.com/wp-i/tft-trait-atlas) | S19 多纹章与本局合奏解算，覆盖 8–11 人口，可复制小队代码 | [在线页](https://wp-i.github.io/tft-trait-atlas/) · [对应源码](https://github.com/wp-i/tft-trait-atlas/tree/d8608ab2f5edca7a33d92a8cffc1795e3101b106)，2026-12-05 |
 | [ai-now](https://github.com/wp-i/ai-now) | 直接展示不同方向的 AI 产出与作品所体现的边界。拖动对照查看照片修复前后的细节，也可以对齐播放原片和修复片段。 | [在线页](https://ai-now-cn-261113.wp9617.chatgpt.site/)，[更新记录](https://github.com/wp-i/ai-now/commit/86f343c96915aed2af7d51a0f1a2833a4e750521)，2026-12-05 |
-| [Reelink](https://github.com/wp-i/reelink) | Windows 本地二维码识别、影视更名预览与持久化撤销、自定义资源入口；无运行时 LLM/遥测；`0.1.9` 源码已公开，该版本暂无 Release 安装包 | [README](https://github.com/wp-i/reelink/blob/37feeebc1e97f6456d14e70c79d56a942d9a9577/README.md) 与 [功能约定](https://github.com/wp-i/reelink/blob/37feeebc1e97f6456d14e70c79d56a942d9a9577/docs/CONTRACT.md)，2026-09-28 |
+| [Reelink](https://github.com/wp-i/reelink) | Windows 桌面扫码、更名与持久化撤销，独立 Chrome 扩展；0.2.2 源码公开，暂无公开 Release 安装包 | [版本与交接](https://github.com/wp-i/reelink/blob/3a9cce404a73aafdc6357c9fe992f53ce51257b4/HANDOFF.md) · [扩展用法](https://github.com/wp-i/reelink/blob/3a9cce404a73aafdc6357c9fe992f53ce51257b4/docs/CHROME_EXTENSION.md)，2026-12-05 |
 | [swordshield-notes](https://github.com/wp-i/swordshield-notes) | 早期版本；有 releases/tag `v0.1.0` 与 Windows x64 安装包 | [仓库](https://github.com/wp-i/swordshield-notes)，2026-09-07 |
 | [nodestitch](https://github.com/wp-i/nodestitch) | 原型；暂无公开 release。打开时间轴时直接定位到最新节点，输入内容后按回车即可添加。 | [仓库](https://github.com/wp-i/nodestitch)，[更新记录](https://github.com/wp-i/nodestitch/commit/fbae9e911d0892f203e0501eff2030ebe91d3747)，2026-12-05 |
 
