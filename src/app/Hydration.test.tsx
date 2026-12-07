@@ -18,10 +18,10 @@ describe('prerendered App', () => {
     const originalLinks = [...container.querySelectorAll('a')].map(link => link.getAttribute('href'));
     // This separate qualification trial intentionally exposes only the target prerequisite sentence via facts.
     // The B-P03 no-new-content contract remains historical; full boundary/review metadata stays unrendered.
-    const prerequisites = '需要本地配置、MediaCrawler 与平台登录';
+    const prerequisites = '本地运行，抖音采集另需 MediaCrawler 和平台登录';
     const target = site.projects.find(project => project.slug === 'comment-vision-claw')!;
     expect(target.boundary.split('。')[0]).toBe(prerequisites);
-    expect(target.facts).toEqual(['按互动量筛选', '保留截图与上下文', '导出图文 PDF', prerequisites]);
+    expect(target.facts).toEqual(['B 站视频与 UP 主双榜', '逐条复核过滤原因', '抖音热评截图与 PDF', prerequisites]);
     for (const project of site.projects) {
       const article = container.querySelector(`[id="${project.slug}"]`)!;
       const renderedFacts = [...article.querySelectorAll('li')].map(item => item.textContent);

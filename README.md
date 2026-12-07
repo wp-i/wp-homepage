@@ -7,7 +7,7 @@ WP 的个人作品集。在同一个页面了解每件工具解决什么问题�
 ## 展示项目
 
 1. [webArt](https://github.com/wp-i/webArt)：六份可预览、可下载源码的网页设计。
-2. [comment-vision-claw](https://github.com/wp-i/comment-vision-claw)：抖音关键词热评抓取、截图与 PDF；需要本地配置、MediaCrawler 与平台登录，AI 分析只解释假设。
+2. [comment-vision-claw](https://github.com/wp-i/comment-vision-claw)：本地 B 站主题视频与 UP 主双榜，可复核过滤原因。抖音热评支持截图和 PDF，采集需另配 MediaCrawler 并登录。
 3. [tft-trait-atlas](https://wp-i.github.io/tft-trait-atlas/)：用已有纹章和本局合奏弈子求解 S19 的 8–11 人口阵容，支持复制小队代码。
 4. [ai-now](https://github.com/wp-i/ai-now)：通过原图、原片、音轨与可玩作品了解 AI 的能力边界。[在线浏览](https://ai-now-cn-261113.wp9617.chatgpt.site/)。拖动对照查看照片修复前后的细节，也可以对齐播放原片和修复片段。
 5. [Reelink](https://github.com/wp-i/reelink)：Windows 本地扫码、影视更名与撤销，另提供独立 Chrome 扫码扩展。当前源码为 `0.2.2`，使用者可从源码构建。
