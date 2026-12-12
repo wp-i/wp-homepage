@@ -64,10 +64,10 @@ const projects: readonly Project[] = [
     slug: 'ai-now', title: 'ai-now', chineseTitle: 'AI 能力边界',
     category: '网页 × AI 科普', status: '可在线浏览',
     hook: '从真实产出，看 AI 现在能做到哪一步。',
-    description: '按图像、视频、声音、游戏和网页创作浏览近期 AI 作品。拖动对照查看照片修复前后的细节，对齐播放原片和修复片段，也可以试听音轨或试玩游戏。',
-    insight: '一张有说服力的图、一段能听出变化的声音，比模型排行榜更容易让人理解实际进展。每件作品都能回到原作者或原始发布。',
+    description: '放大 AI 生成的瀑布和北京胡同，拖动查看同一座山落雪前后，再同步看实拍旧片与 AI 修复画面。也可以试听音轨、试玩游戏和体验网页。',
+    insight: '图像和视频只按实拍感选片。每件作品都注明来源，能看出哪些画面由模型生成，哪些用到了实拍素材。',
     boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
-    reviewedAt: '2026-12-05', sourceUrl: 'https://github.com/wp-i/ai-now',
+    reviewedAt: '2026-12-13', sourceUrl: 'https://github.com/wp-i/ai-now',
     links: [
       { label: '浏览网站', href: 'https://ai-now-cn-261113.wp9617.chatgpt.site/', primary: true },
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-now' },
