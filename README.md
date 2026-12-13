@@ -9,7 +9,7 @@ WP 的个人作品集。在同一个页面了解每件工具解决什么问题�
 1. [webArt](https://github.com/wp-i/webArt)：六份可预览、可下载源码的网页设计。
 2. [comment-vision-claw](https://github.com/wp-i/comment-vision-claw)：本地 B 站主题视频与 UP 主双榜，可复核过滤原因。抖音热评支持截图和 PDF，采集需另配 MediaCrawler 并登录。
 3. [tft-trait-atlas](https://wp-i.github.io/tft-trait-atlas/)：用已有纹章和本局合奏弈子求解 S19 的 8–11 人口阵容，支持复制小队代码。
-4. [ai-now](https://github.com/wp-i/ai-now) 以实拍感筛选图像与视频，可以放大生成图、拖动查看雪景编辑、同步对照实拍旧片与修复结果。[在线浏览](https://ai-now-cn-261113.wp9617.chatgpt.site/)
+4. [ai-now](https://github.com/wp-i/ai-now) 以实拍感筛选图像与视频，可以按原始像素查看街拍、拖动对照雪景编辑和旧片修复。[在线浏览](https://ai-now-cn-261113.wp9617.chatgpt.site/)
 5. [Reelink](https://github.com/wp-i/reelink)：Windows 本地扫码、影视更名与撤销，另提供独立 Chrome 扫码扩展。当前源码为 `0.2.2`，使用者可从源码构建。
 6. [swordshield-notes](https://github.com/wp-i/swordshield-notes)：早期版本，含 `v0.1.0` Windows x64 安装包。
 7. [nodestitch](https://github.com/wp-i/nodestitch)：原型，暂无公开 release。打开时间轴时直接定位到最新节点，输入内容后按回车即可添加。
