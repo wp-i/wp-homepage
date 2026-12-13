@@ -64,15 +64,15 @@ const projects: readonly Project[] = [
     slug: 'ai-now', title: 'ai-now', chineseTitle: 'AI 能力边界',
     category: '网页 × AI 科普', status: '可在线浏览',
     hook: '从真实产出，看 AI 现在能做到哪一步。',
-    description: '滑动浏览 AI 生成的纽约地铁、街角人像和自然风光，点开原图看细节。拖动分隔线对照山景落雪前后，也能暂停旧片，在同一帧比较修复效果。',
-    insight: '图像和视频只按实拍感选片。每件作品都注明来源，能看出哪些画面由模型生成，哪些用到了实拍素材。',
+    description: '升高海平面，看岛屿慢慢消失。听《末班车》时随时把流行编曲切成爵士，或进 Dawnlings 倾斜山谷，带着小团子滚下山坡。',
+    insight: '从可操作的网页、能开局的游戏和可对听的录音看 AI 做了什么。图像和视频只按实拍感筛选，能放大街拍、逐帧比较旧片修复。',
     boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
     reviewedAt: '2026-12-13', sourceUrl: 'https://github.com/wp-i/ai-now',
     links: [
       { label: '浏览网站', href: 'https://ai-now-cn-261113.wp9617.chatgpt.site/', primary: true },
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-now' },
     ],
-    facts: ['原图与原片', '可操作的前后对照', '公开来源'],
+    facts: ['试玩与交互网页', '同一进度切换音轨', '原图与逐帧对照'],
   },
   {
     slug: 'reelink', title: 'Reelink', chineseTitle: '扫码与影视整理', icon: 'projects/reelink.svg', platform: 'windows',
