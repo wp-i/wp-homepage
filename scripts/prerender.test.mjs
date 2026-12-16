@@ -22,14 +22,14 @@ test('production HTML and client keep the same content and subdirectory image pa
     const root = dom.window.document.getElementById('root');
     const articles = [...root.querySelectorAll('article')];
     assert.deepEqual(articles.map(article => article.id), [
-      'webart', 'comment-vision-claw', 'tft-trait-atlas', 'ai-now',
-      'reelink', 'swordshield-notes', 'nodestitch',
+      'tft-trait-atlas', 'ai-now', 'zhihuo',
+      'swordshield-notes', 'reelink', 'comment-vision-claw',
     ]);
     const text = articles.map(article => article.textContent);
     const links = [...root.querySelectorAll('a')].map(link => link.getAttribute('href'));
     const images = [...root.querySelectorAll('article img')];
     assert.deepEqual(images.map(image => image.getAttribute('src')), [
-      './projects/reelink.svg', './projects/swordshield-notes.png', './projects/nodestitch.svg',
+      './projects/zhihuo.png', './projects/swordshield-notes.png', './projects/reelink.svg',
     ]);
     for (const image of images) {
       assert.ok(image.src.startsWith('https://wp-i.github.io/wp-homepage/projects/'));

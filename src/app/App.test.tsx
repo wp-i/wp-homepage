@@ -6,7 +6,8 @@ describe('App', () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: '做有用的软件' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'tft-trait-atlas' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'webArt' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'ZhiHuo' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'webArt' })).not.toBeInTheDocument();
     const navigation = screen.getByRole('navigation', { name: '主要导航' });
     expect(within(navigation).getByRole('link', { name: '作品' })).toHaveAttribute('href', '#work');
   });

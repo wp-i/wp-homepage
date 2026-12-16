@@ -1,50 +1,42 @@
-# WP Homepage
+# WP · 做有用的软件
 
-WP 的个人作品集。在同一个页面了解每件工具解决什么问题，打开在线体验、下载设计模板，或找到 Windows 应用的获取方式。
+[浏览作品主页](https://wp-i.github.io/wp-homepage/) · [直接查看作品](https://wp-i.github.io/wp-homepage/#work)
 
-[浏览作品主页](https://wp-i.github.io/wp-homepage/)
+一个中文优先的 React 作品集。作品名称、使用场景、限制、来源和入口集中在 [site.ts](src/content/site.ts)。构建时将项目列表预渲染进 HTML，在线解算器只在点击「页内体验」时加载，关闭即移除。
 
-## 展示项目
+## 作品与入口
 
-1. [webArt](https://github.com/wp-i/webArt)：六份可预览、可下载源码的网页设计。
-2. [comment-vision-claw](https://github.com/wp-i/comment-vision-claw)：本地 B 站主题视频与 UP 主双榜，可复核过滤原因。抖音热评支持截图和 PDF，采集需另配 MediaCrawler 并登录。
-3. [tft-trait-atlas](https://wp-i.github.io/tft-trait-atlas/)：用已有纹章和本局合奏弈子求解 S19 的 8–11 人口阵容，支持复制小队代码。
-4. [ai-now](https://github.com/wp-i/ai-now) 在行星实验室调海平面，切换《末班车》的两种编曲，试玩 Dawnlings，放大街拍或逐帧比较实拍旧片的修复效果。[在线浏览](https://ai-now-cn-261113.wp9617.chatgpt.site/)
-5. [Reelink](https://github.com/wp-i/reelink)：Windows 本地扫码、影视更名与撤销，另提供独立 Chrome 扫码扩展。当前源码为 `0.2.2`，使用者可从源码构建。
-6. [swordshield-notes](https://github.com/wp-i/swordshield-notes)：早期版本，含 `v0.1.0` Windows x64 安装包。
-7. [nodestitch](https://github.com/wp-i/nodestitch)：原型，暂无公开 release。打开时间轴时直接定位到最新节点，输入内容后按回车即可添加。
-
-羁绊天梯的页内体验会在点击时加载解算器，关闭即移除，也可直接打开独立站点。
-
-项目以真实可核查门槛、独特视角、表现力和互动/交流价值编排，详见 [`docs/PROJECT_SELECTION.md`](docs/PROJECT_SELECTION.md)。
-
-三个 Windows 项目统一展示原始品牌图标、“GitHub 源码”和“获取与使用”入口；获取入口指向各自说明页，按实际发布状态提供下载或源码构建方法。
+| 作品 | 可以试什么 | 获取方式 |
+| --- | --- | --- |
+| [羁绊天梯](https://github.com/wp-i/tft-trait-atlas) | 比较 S19 在不同纹章和合奏条件下的 8–11 人口阵容 | [在线解算](https://wp-i.github.io/tft-trait-atlas/) |
+| [AI Now](https://github.com/wp-i/ai-now) | 同步切换编曲，逐帧对照修复画面，试玩互动作品 | [在线体验](https://ai-now-cn-261113.wp9617.chatgpt.site/) |
+| [枝火](https://github.com/wp-i/zhihuo) | 通过 12 个 JavaScript 练习完成视频章节生成器和发布检查单 | [Windows 源码构建](https://github.com/wp-i/zhihuo#快速开始) |
+| [剑盾纪事](https://github.com/wp-i/swordshield-notes) | 在桌面上分栏管理要推进和要坚持的事 | [Windows x64 预览版](https://github.com/wp-i/swordshield-notes/releases/tag/v0.1.0) |
+| [Reelink](https://github.com/wp-i/reelink) | 框选扫码，预览和撤销影视文件改名 | [Windows 与独立 Chrome 扩展构建](https://github.com/wp-i/reelink#readme) |
+| [热评视界](https://github.com/wp-i/comment-vision-claw) | 按主题查找 B 站视频和 UP 主，复核过滤原因。抖音热评另需已安装的 MediaCrawler 和登录 | [本地运行](https://github.com/wp-i/comment-vision-claw#开始使用) |
 
 ## 本地运行
 
-需要 Node.js 22.12 或更高版本：
+需要 Node.js 22.12 或更高版本。在仓库根目录运行以下命令，再打开终端显示的地址。
 
-```bash
+```sh
 npm ci
 npm run dev
 ```
 
-可运行的检查：
+## 修改与验证
 
-```bash
+改动作品列表时，同步更新[选取记录](docs/PROJECT_SELECTION.md)和排序测试。生产构建输出到 `dist/`，由 GitHub Pages 托管。站点无需后端、账号或密钥。
+
+```sh
 npm run lint
 npm run typecheck
 npm test
 npm run build
+npm run test:prerender
 npm run test:e2e
 ```
 
-首次运行 E2E 前执行 `npx playwright install`。生产发布沿用现有 GitHub Pages；本项目不需要后端、账号、analytics 或 secrets。
+首次运行端到端测试前执行 `npx playwright install`，Edge 项目还需要本机安装 Microsoft Edge。完整的浏览器和屏幕尺寸要求见 [AGENTS.md](AGENTS.md)。
 
-## 约束
-
-保持静态 React/Vite、严格 TypeScript、真实外链、语义 HTML、键盘可用、响应式布局和 reduced-motion 支持。发布前按 [`AGENTS.md`](AGENTS.md) 的验证矩阵检查；README 不宣称未实际测试的覆盖或性能。
-
-## 许可证
-
-[MIT](LICENSE)
+[MIT 许可证](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)
