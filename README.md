@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | [羁绊天梯](https://github.com/wp-i/tft-trait-atlas) | 比较 S19 在不同纹章和合奏条件下的 8–11 人口阵容 | [在线解算](https://wp-i.github.io/tft-trait-atlas/) |
 | [AI Now](https://github.com/wp-i/ai-now) | 同步切换编曲，逐帧对照修复画面，试玩互动作品 | [在线体验](https://ai-now-cn-261113.wp9617.chatgpt.site/) |
-| [枝火](https://github.com/wp-i/zhihuo) | 通过 12 个 JavaScript 练习完成视频章节生成器和发布检查单 | [Windows 源码构建](https://github.com/wp-i/zhihuo#快速开始) |
+| [枝火](https://github.com/wp-i/zhihuo) | 离线完成 12 个 JavaScript 练习，制作视频章节生成器和发布检查单 | [Windows x64 安装包](https://github.com/wp-i/zhihuo/releases/tag/v0.6.6) |
 | [剑盾纪事](https://github.com/wp-i/swordshield-notes) | 在桌面上分栏管理要推进和要坚持的事 | [Windows x64 预览版](https://github.com/wp-i/swordshield-notes/releases/tag/v0.1.0) |
 | [Reelink](https://github.com/wp-i/reelink) | 框选扫码，预览和撤销影视文件改名 | [Windows 与独立 Chrome 扩展构建](https://github.com/wp-i/reelink#readme) |
 | [热评视界](https://github.com/wp-i/comment-vision-claw) | 按主题查找 B 站视频和 UP 主，复核过滤原因。抖音热评另需已安装的 MediaCrawler 和登录 | [本地运行](https://github.com/wp-i/comment-vision-claw#开始使用) |

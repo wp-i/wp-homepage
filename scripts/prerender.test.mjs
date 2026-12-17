@@ -26,6 +26,9 @@ test('production HTML and client keep the same content and subdirectory image pa
       'swordshield-notes', 'reelink', 'comment-vision-claw',
     ]);
     const text = articles.map(article => article.textContent);
+    const workshop = root.querySelector('#zhihuo').textContent;
+    assert.match(workshop, /Windows x64 安装包/);
+    assert.doesNotMatch(workshop, /暂无独立安装包|需从源码构建/);
     const links = [...root.querySelectorAll('a')].map(link => link.getAttribute('href'));
     const images = [...root.querySelectorAll('article img')];
     assert.deepEqual(images.map(image => image.getAttribute('src')), [

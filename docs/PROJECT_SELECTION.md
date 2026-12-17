@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | [tft-trait-atlas](https://github.com/wp-i/tft-trait-atlas) | S19 多纹章与本局合奏解算，覆盖 8–11 人口，可复制小队代码 | [在线页](https://wp-i.github.io/tft-trait-atlas/) · [对应源码](https://github.com/wp-i/tft-trait-atlas/tree/d8608ab2f5edca7a33d92a8cffc1795e3101b106)，2026-12-05 |
 | [ai-now](https://github.com/wp-i/ai-now) | 可调整行星海平面、试玩 Dawnlings、在同一进度听两种编曲。图像和视频只按实拍感入选，能放大原图、逐帧比较旧片修复。 | [在线页](https://ai-now-cn-261113.wp9617.chatgpt.site/)，[收录记录](https://github.com/wp-i/ai-now/blob/main/docs/releases.md)，2026-12-13 |
-| [ZhiHuo](https://github.com/wp-i/zhihuo) | Windows x64 的离线编程工坊，12 个 JavaScript 练习，0.6.5 源码版 | [运行说明](https://github.com/wp-i/zhihuo#快速开始) · [课程定义](https://github.com/wp-i/zhihuo/tree/main/course)，2026-12-17 |
+| [ZhiHuo](https://github.com/wp-i/zhihuo) | Windows x64 离线编程工坊，安装包自带编辑器和 12 个 JavaScript 练习 | [0.6.6 安装包及校验值](https://github.com/wp-i/zhihuo/releases/tag/v0.6.6) · [课程定义](https://github.com/wp-i/zhihuo/tree/v0.6.6/course)，2026-12-17 |
 | [swordshield-notes](https://github.com/wp-i/swordshield-notes) | 双栏任务看板，早期版本提供 Windows x64 安装包 | [v0.1.0 发布页](https://github.com/wp-i/swordshield-notes/releases/tag/v0.1.0)，2026-12-17 |
 | [Reelink](https://github.com/wp-i/reelink) | Windows 桌面扫码、更名与持久化撤销，独立 Chrome 扩展；0.2.2 源码公开，暂无公开 Release 安装包 | [版本与交接](https://github.com/wp-i/reelink/blob/3a9cce404a73aafdc6357c9fe992f53ce51257b4/HANDOFF.md) · [扩展用法](https://github.com/wp-i/reelink/blob/3a9cce404a73aafdc6357c9fe992f53ce51257b4/docs/CHROME_EXTENSION.md)，2026-12-05 |
 | [comment-vision-claw](https://github.com/wp-i/comment-vision-claw) | B 站按主题推荐视频和 UP 主并展示过滤依据，抖音热评支持截图和 PDF，抖音采集另需登录 | [仓库](https://github.com/wp-i/comment-vision-claw)，2026-12-07 |
@@ -32,7 +32,7 @@
 
 ## 2026-12-17 展示复核
 
-优先展示访客能立即试用、能自己核对结果的项目。羁绊天梯可以直接比较增加一枚纹章前后的阵容，AI Now 可以在同一进度对听两种编曲。枝火的两个作品由练习者写的函数驱动，目前需要从源码构建。
+优先展示访客能立即试用、能自己核对结果的项目。羁绊天梯可以直接比较增加一枚纹章前后的阵容，AI Now 可以在同一进度对听两种编曲。枝火的两个作品由练习者写的函数驱动。0.6.6 提供独立安装包，无需配置开发环境。
 
 剑盾纪事有公开安装包，Reelink 提供桌面工具与浏览器扩展的构建路径。热评视界可独立使用 B 站主题发现，抖音采集依赖已有的兼容环境，放在最后。
 
