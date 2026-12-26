@@ -34,16 +34,16 @@ const projects: readonly Project[] = [
   {
     slug: 'ai-now', title: 'ai-now', chineseTitle: 'AI 作品体验馆',
     category: '网页 × AI 科普', status: '可在线浏览',
-    hook: '从真实产出，看 AI 现在能做到哪一步。',
-    description: '在行星实验室升高海平面，看岛屿慢慢消失。听《末班车》时把流行编曲切成爵士，或拖动进度条，逐帧比较旧片修复前后的细节。',
-    insight: '从可操作的网页、能开局的游戏和可对听的录音看 AI 做了什么。图像和视频只按实拍感筛选，能放大街拍、逐帧比较旧片修复。',
+    hook: '把镜头停在按下快门的那一刻。',
+    description: '跳到黑沙滩短片的第 7 秒，看摄影师的手指怎样按下快门。放大街角人像，转动冰环星，或按模型和功能搜索近期更新与官方出处。',
+    insight: '从原片、可操作的网页和游戏里看 AI 做了什么。按同一进度试听三种编曲，逐帧检查旧片修复，也能查到作者、参考素材与制作条件。',
     boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
-    reviewedAt: '2026-12-17', sourceUrl: 'https://github.com/wp-i/ai-now',
+    reviewedAt: '2026-12-26', sourceUrl: 'https://github.com/wp-i/ai-now',
     links: [
       { label: '浏览网站', href: 'https://ai-now-cn-261113.wp9617.chatgpt.site/', primary: true },
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-now' },
     ],
-    facts: ['试玩与交互网页', '同一进度切换音轨', '原图与逐帧对照'],
+    facts: ['原片定位与逐帧对照', '互动网页与游戏', '搜索模型动态'],
   },
   {
     slug: 'zhihuo', title: 'ZhiHuo', chineseTitle: '枝火 · 前端工坊', icon: 'projects/zhihuo.png', platform: 'windows',
