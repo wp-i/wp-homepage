@@ -9,7 +9,7 @@
 | 作品 | 可以试什么 | 获取方式 |
 | --- | --- | --- |
 | [羁绊天梯](https://github.com/wp-i/tft-trait-atlas) | 比较 S19 在不同纹章和合奏条件下的 8–11 人口阵容 | [在线解算](https://wp-i.github.io/tft-trait-atlas/) |
-| [AI Now](https://github.com/wp-i/ai-now) | 跳到短片特写，放大街拍，转动行星，按功能查模型 | [在线体验](https://ai-now-cn-261113.wp9617.chatgpt.site/) · [模型动态](https://ai-now-cn-261113.wp9617.chatgpt.site/updates) |
+| [AI Now](https://github.com/wp-i/ai-now) | 看快门特写，转动行星，对照同一次视频对话的四个时刻 | [在线体验](https://ai-now-cn-261113.wp9617.chatgpt.site/) · [模型动态](https://ai-now-cn-261113.wp9617.chatgpt.site/updates) · [近 7 天](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?range=week) · [演示与作品](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?media=1) |
 | [枝火](https://github.com/wp-i/zhihuo) | 离线完成 12 个 JavaScript 练习，制作视频章节生成器和发布检查单 | [Windows x64 安装包](https://github.com/wp-i/zhihuo/releases/tag/v0.6.6) |
 | [剑盾纪事](https://github.com/wp-i/swordshield-notes) | 在桌面上分栏管理要推进和要坚持的事 | [Windows x64 预览版](https://github.com/wp-i/swordshield-notes/releases/tag/v0.1.0) |
 | [Reelink](https://github.com/wp-i/reelink) | 框选扫码，预览和撤销影视文件改名 | [Windows 与独立 Chrome 扩展构建](https://github.com/wp-i/reelink#readme) |
