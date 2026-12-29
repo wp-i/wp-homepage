@@ -16,7 +16,12 @@ test('renders the redesigned portfolio contract', async ({ page }) => {
     await expect(page.getByRole('heading', { level: 3, name: title })).toBeVisible();
   }
   await expect(page.getByText('早期版本', { exact: true })).toBeVisible();
-  await expect(page.getByText('可从源码构建', { exact: true })).toBeVisible();
+  const reelink = page.locator('#reelink');
+  await expect(reelink.getByText('0.2.6 · 可从源码构建', { exact: true })).toBeVisible();
+  await expect(reelink).toContainText('Alt+Q');
+  await expect(reelink).toContainText('勾选「登录后启用」');
+  await expect(reelink).toContainText('批量加前缀或后缀');
+  await expect(reelink).toContainText('重启后仍可撤销');
   await expect(page.locator('#nodestitch, #autoForge, #webart, #work a[href*="/webArt"]')).toHaveCount(0);
 });
 

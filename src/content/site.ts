@@ -74,16 +74,16 @@ const projects: readonly Project[] = [
   },
   {
     slug: 'reelink', title: 'Reelink', chineseTitle: '扫码与影视整理', icon: 'projects/reelink.svg', platform: 'windows',
-    category: '桌面 × 本地小工具', status: '可从源码构建', hook: '读出截图里的链接，理清文件里的名字。',
-    description: '在 Windows 上从截图中识别二维码，预览并确认影视文件更名。也可以用独立的 Chrome 扩展，直接在当前标签页框选扫码。',
-    insight: '扫码和整理文件都是短暂的小动作。把它们放进一个轻量窗口，保留手动确认与可撤销的余地，让工具少打断正在做的事。',
-    boundary: '桌面端面向 Windows，扫码和更名在本机进行，重命名记录支持持久化撤销。Chrome 扩展可独立使用。0.2.2 源码已公开，目前可从源码构建。',
-    reviewedAt: '2026-12-17', sourceUrl: 'https://github.com/wp-i/reelink',
+    category: 'Windows × 本地工具', status: '0.2.6 · 可从源码构建', hook: '读出截图里的链接，理清文件里的名字。',
+    description: '按 Alt+Q 框选二维码。在安装版中勾选「登录后启用」，关闭主窗口也能扫码。给文件名批量加前缀或后缀，先预览再确认，重启后仍可撤销。',
+    insight: '给「01」「02」统一加上前缀「第」和后缀「集」，就能保留原来的编号，改成「第01集」「第02集」。单独编辑过的文件名会保留。',
+    boundary: '扫码和改名都在本机完成。登录后启用快捷键需要在安装版中手动勾选，主程序与快捷键进程都退出后 Alt+Q 不生效。Chrome 扩展可独立使用。GitHub Actions 提供试用构建，暂无正式 Release。',
+    reviewedAt: '2026-12-30', sourceUrl: 'https://github.com/wp-i/reelink',
     links: [
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/reelink', primary: true },
       { label: '获取与使用', href: 'https://github.com/wp-i/reelink#readme' },
     ],
-    facts: ['本地二维码识别', '更名预览与撤销', '独立 Chrome 扩展'],
+    facts: ['本地识别', '批量改名', '独立 Chrome 扩展'],
   },
   {
     slug: 'comment-vision-claw', title: 'comment-vision-claw', chineseTitle: '热评视界',

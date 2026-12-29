@@ -12,7 +12,7 @@
 | [AI Now](https://github.com/wp-i/ai-now) | 看快门特写，转动行星，对照同一次视频对话的四个时刻 | [在线体验](https://ai-now-cn-261113.wp9617.chatgpt.site/) · [模型动态](https://ai-now-cn-261113.wp9617.chatgpt.site/updates) · [近 7 天](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?range=week) · [演示与作品](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?media=1) |
 | [枝火](https://github.com/wp-i/zhihuo) | 离线完成 12 个 JavaScript 练习，制作视频章节生成器和发布检查单 | [Windows x64 安装包](https://github.com/wp-i/zhihuo/releases/tag/v0.6.6) |
 | [剑盾纪事](https://github.com/wp-i/swordshield-notes) | 在桌面上分栏管理要推进和要坚持的事 | [Windows x64 预览版](https://github.com/wp-i/swordshield-notes/releases/tag/v0.1.0) |
-| [Reelink](https://github.com/wp-i/reelink) | 框选扫码，预览和撤销影视文件改名 | [Windows 与独立 Chrome 扩展构建](https://github.com/wp-i/reelink#readme) |
+| [Reelink 0.2.6](https://github.com/wp-i/reelink) | 按 Alt+Q 框选扫码，给文件名批量加前缀或后缀，改名前可预览，重启后仍可撤销 | [Windows 与独立 Chrome 扩展试用构建](https://github.com/wp-i/reelink#readme) |
 | [热评视界](https://github.com/wp-i/comment-vision-claw) | 按主题查找 B 站视频和 UP 主，复核过滤原因。抖音热评另需已安装的 MediaCrawler 和登录 | [本地运行](https://github.com/wp-i/comment-vision-claw#开始使用) |
 
 ## 本地运行
