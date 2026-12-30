@@ -9,13 +9,13 @@ Warm white paper, dark ink, editorial Chinese typography and restrained lime acc
 
 ## Project directory
 
-All six projects have equal status and appear in one single-column editorial directory. On desktop each row aligns its sequence number, canonical English project name, Chinese positioning and introduction, characteristics, status and links into readable columns. On narrow screens those fields stack in the same order without horizontal scrolling. Project names remain canonical English; Chinese copy supplies context.
+All five projects have equal status and appear in one single-column editorial directory. On desktop each row aligns its sequence number, canonical English project name, Chinese positioning and introduction, characteristics, status and links into readable columns. On narrow screens those fields stack in the same order without horizontal scrolling. Project names remain canonical English; Chinese copy supplies context.
 
-The directory contains `tft-trait-atlas`, `ai-now`, `ZhiHuo`, `swordshield-notes`, `Reelink` and `comment-vision-claw`. A project may include its own small decorative brand icon beside its title; this does not change the directory grid or create a featured tier. It has no screenshots, source disclosure expansion or dark TFT panel. TFT keeps a small page-level experience button and a real native dialog.
+The directory contains `tft-trait-atlas`, `ai-now`, `swordshield-notes`, `Reelink` and `comment-vision-claw`. A project may include its own small decorative brand icon beside its title; this does not change the directory grid or create a featured tier. It has no screenshots, source disclosure expansion or dark TFT panel. TFT keeps a small page-level experience button and a real native dialog.
 
 ## Interaction and accessibility
 
-The three Windows projects use their own original icons in the same 28×28 slot,
+The two Windows projects use their own original icons in the same 28×28 slot,
 with a separate title text column so long names wrap beside the icon. Their two
 actions always read `GitHub 源码` then `获取与使用`: equal-width stacked rows on
 desktop, equal-width columns on narrow screens. The latter points to each

@@ -46,20 +46,6 @@ const projects: readonly Project[] = [
     facts: ['原片定位与逐帧对照', '互动网页与游戏', '搜索模型动态'],
   },
   {
-    slug: 'zhihuo', title: 'ZhiHuo', chineseTitle: '枝火 · 前端工坊', icon: 'projects/zhihuo.png', platform: 'windows',
-    category: '桌面 × 编程练习', status: '安装版 0.6.6',
-    hook: '把自己写的函数，用在一件作品里。',
-    description: '开场剪短 5 秒，后面的章节该从哪一秒开始？写一段 JavaScript，让自己的函数生成时间目录，再做一张能勾选、能筛选的发布检查单。',
-    insight: '每次改稿都能看见函数的输出如何改变作品。两棵技能树允许从片段时长或清单操作开始。',
-    boundary: '安装包内含编辑器和 JavaScript 引擎，下载后可离线练习。示例画面由程序绘制，不支持导入或导出视频。',
-    reviewedAt: '2026-12-17', sourceUrl: 'https://github.com/wp-i/zhihuo',
-    links: [
-      { label: 'GitHub 源码', href: 'https://github.com/wp-i/zhihuo', primary: true },
-      { label: '获取与使用', href: 'https://github.com/wp-i/zhihuo#readme' },
-    ],
-    facts: ['12 个练习', '无需配置开发环境', 'Windows x64 安装包'],
-  },
-  {
     slug: 'swordshield-notes', title: 'swordshield-notes', chineseTitle: '剑盾纪事', icon: 'projects/swordshield-notes.png', platform: 'windows',
     category: '桌面 × 轻量规划', status: '早期版本', hook: '一些事要推进，一些事要守住。',
     description: '把想推进的事放在「剑」栏，把要坚持的习惯放在「盾」栏。两栏之间可以直接拖动任务，移除的条目保存在本机历史里。',

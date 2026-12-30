@@ -8,10 +8,10 @@ test('renders the redesigned portfolio contract', async ({ page }) => {
   await expect(nav.getByRole('link', { name: '作品' })).toHaveAttribute('href', '#work');
   await expect(page.locator('#contact, a[href="#contact"]')).toHaveCount(0);
   const projects = page.locator('#work article');
-  await expect(projects).toHaveCount(6);
-  await expect(projects.locator('h3')).toHaveText(['tft-trait-atlas', 'ai-now', 'ZhiHuo', 'swordshield-notes', 'Reelink', 'comment-vision-claw']);
+  await expect(projects).toHaveCount(5);
+  await expect(projects.locator('h3')).toHaveText(['tft-trait-atlas', 'ai-now', 'swordshield-notes', 'Reelink', 'comment-vision-claw']);
   await expect(page.getByRole('heading', { name: /精选作品|更多项目/ })).toHaveCount(0);
-  for (const title of ['tft-trait-atlas', 'comment-vision-claw', 'ZhiHuo',
+  for (const title of ['tft-trait-atlas', 'comment-vision-claw',
     'swordshield-notes', 'Reelink', 'ai-now']) {
     await expect(page.getByRole('heading', { level: 3, name: title })).toBeVisible();
   }
@@ -27,8 +27,8 @@ test('renders the redesigned portfolio contract', async ({ page }) => {
 
 test('keeps every external link safe', async ({ page }) => {
   await expect(page.locator('#work details, #tft-trait-atlas img')).toHaveCount(0);
-  await expect(page.locator('#work article[data-platform="windows"]')).toHaveCount(3);
-  for (const slug of ['zhihuo', 'swordshield-notes', 'reelink']) {
+  await expect(page.locator('#work article[data-platform="windows"]')).toHaveCount(2);
+  for (const slug of ['swordshield-notes', 'reelink']) {
     const project = page.locator(`#${slug}`);
     await project.scrollIntoViewIfNeeded();
     const icon = project.locator('h3 img');
@@ -127,10 +127,8 @@ test('has no console errors and captures review viewports', async ({ page }, tes
     await expect(project).toHaveCSS('opacity', '1');
   }
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-  const workshop = page.locator('#zhihuo');
   if (['chrome-1280x720', 'mobile-chrome-360x800'].includes(testInfo.project.name)) {
     await page.screenshot({ fullPage: true, path: `artifacts/redesign-${testInfo.project.name}.png` });
-    await workshop.screenshot({ path: `artifacts/zhihuo-${testInfo.project.name}.png` });
   }
   await page.waitForLoadState('networkidle');
   expect(errors).toEqual([]);
