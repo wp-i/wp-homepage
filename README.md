@@ -9,7 +9,7 @@
 | 作品 | 可以试什么 | 获取方式 |
 | --- | --- | --- |
 | [羁绊天梯](https://github.com/wp-i/tft-trait-atlas) | 比较 S19 在不同纹章和合奏条件下的 8–11 人口阵容 | [在线解算](https://wp-i.github.io/tft-trait-atlas/) |
-| [AI Now](https://github.com/wp-i/ai-now) | 看快门特写，转动行星，对照同一次视频对话的四个时刻 | [在线体验](https://ai-now-cn-261113.wp9617.chatgpt.site/) · [模型动态](https://ai-now-cn-261113.wp9617.chatgpt.site/updates) · [近 7 天](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?range=week) · [演示与作品](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?media=1) |
+| [AI Now](https://github.com/wp-i/ai-now) | 逐帧看可灵 4.5，查 ChatGPT Skydive 五项计时，试做读表题 | [在线体验](https://ai-now-cn-261113.wp9617.chatgpt.site/) · [可灵三图合拍](https://ai-now-cn-261113.wp9617.chatgpt.site/updates#kling-45-refs) · [Skydive 实测](https://ai-now-cn-261113.wp9617.chatgpt.site/updates#chatgpt-skydive) · [近 7 天](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?range=week) · [演示与作品](https://ai-now-cn-261113.wp9617.chatgpt.site/updates?media=1) |
 | [枝火](https://github.com/wp-i/zhihuo) | 离线完成 12 个 JavaScript 练习，制作视频章节生成器和发布检查单 | [Windows x64 安装包](https://github.com/wp-i/zhihuo/releases/tag/v0.6.6) |
 | [剑盾纪事](https://github.com/wp-i/swordshield-notes) | 在桌面上分栏管理要推进和要坚持的事 | [Windows x64 预览版](https://github.com/wp-i/swordshield-notes/releases/tag/v0.1.0) |
 | [Reelink 0.2.6](https://github.com/wp-i/reelink) | 按 Alt+Q 框选扫码，给文件名批量加前缀或后缀，改名前可预览，重启后仍可撤销 | [Windows 与独立 Chrome 扩展试用构建](https://github.com/wp-i/reelink#readme) |
