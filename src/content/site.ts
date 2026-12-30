@@ -34,11 +34,11 @@ const projects: readonly Project[] = [
   {
     slug: 'ai-now', title: 'ai-now', chineseTitle: 'AI 作品体验馆',
     category: '网页 × AI 科普', status: '可在线浏览',
-    hook: '把镜头停在按下快门的那一刻。',
-    description: '跳到黑沙滩短片的第 7 秒，再看可灵 4.5 的 45 秒长镜头，找出雨衣的变化。查看 ChatGPT Skydive 的五项计时，试做一道读表题。',
-    insight: '从原片、可操作的网页和游戏里看 AI 做了什么。按同一进度试听三种编曲，逐帧检查旧片修复，也能查到作者、参考素材与制作条件。',
+    hook: '两段过肩摔，停在第 6.2 秒。',
+    description: '同一句指令，可灵 4.5 和 MAGI-2 谁先把人摔进水里？再看 MAGI-2.5 的红蝶广告，给千问生成的透明水滴换底色。',
+    insight: '跳到可灵动画的第 6 秒，逐帧看剑客躲开巨刃。也可以对照 ChatGPT Skydive 的五项计时，自己试做一道读表题。',
     boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
-    reviewedAt: '2026-12-30', sourceUrl: 'https://github.com/wp-i/ai-now',
+    reviewedAt: '2026-12-31', sourceUrl: 'https://github.com/wp-i/ai-now',
     links: [
       { label: '浏览网站', href: 'https://ai-now-cn-261113.wp9617.chatgpt.site/', primary: true },
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-now' },
