@@ -9,10 +9,10 @@ test('renders the redesigned portfolio contract', async ({ page }) => {
   await expect(page.locator('#contact, a[href="#contact"]')).toHaveCount(0);
   const projects = page.locator('#work article');
   await expect(projects).toHaveCount(5);
-  await expect(projects.locator('h3')).toHaveText(['tft-trait-atlas', 'ai-now', 'swordshield-notes', 'Reelink', 'comment-vision-claw']);
+  await expect(projects.locator('h3')).toHaveText(['tft-trait-atlas', 'ai昨日', 'swordshield-notes', 'Reelink', 'comment-vision-claw']);
   await expect(page.getByRole('heading', { name: /精选作品|更多项目/ })).toHaveCount(0);
   for (const title of ['tft-trait-atlas', 'comment-vision-claw',
-    'swordshield-notes', 'Reelink', 'ai-now']) {
+    'swordshield-notes', 'Reelink', 'ai昨日']) {
     await expect(page.getByRole('heading', { level: 3, name: title })).toBeVisible();
   }
   await expect(page.getByText('早期版本', { exact: true })).toBeVisible();
@@ -23,6 +23,17 @@ test('renders the redesigned portfolio contract', async ({ page }) => {
   await expect(reelink).toContainText('批量加前缀或后缀');
   await expect(reelink).toContainText('重启后仍可撤销');
   await expect(page.locator('#nodestitch, #autoForge, #webart, #work a[href*="/webArt"]')).toHaveCount(0);
+});
+
+test('opens ai昨日 from the current and previous project links', async ({ page }) => {
+  const item = page.locator('#ai-yesterday');
+  await expect(item.getByRole('heading', { name: 'ai昨日', exact: true })).toHaveCount(1);
+  await expect(item.getByRole('link', { name: '浏览网站' })).toHaveAttribute('href', 'https://ai-yesterday.wp9617.chatgpt.site/');
+  await expect(item.getByRole('link', { name: 'GitHub 源码' })).toHaveAttribute('href', 'https://github.com/wp-i/ai-yesterday');
+  for (const id of ['ai-now', 'ai-yesterday']) {
+    await page.goto('/#' + id);
+    await expect(item.getByRole('heading')).toBeInViewport();
+  }
 });
 
 test('keeps every external link safe', async ({ page }) => {

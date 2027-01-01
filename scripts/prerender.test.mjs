@@ -22,7 +22,7 @@ test('production HTML and client keep the same content and subdirectory image pa
     const root = dom.window.document.getElementById('root');
     const articles = [...root.querySelectorAll('article')];
     assert.deepEqual(articles.map(article => article.id), [
-      'tft-trait-atlas', 'ai-now',
+      'tft-trait-atlas', 'ai-yesterday',
       'swordshield-notes', 'reelink', 'comment-vision-claw',
     ]);
     const text = articles.map(article => article.textContent);

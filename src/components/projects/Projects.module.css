@@ -3,6 +3,7 @@
 .projectsHeader h2 { font-size:1rem; font-weight:500; letter-spacing:.06em; }
 .projectsList { border-top:1px solid var(--color-ink); }
 .projectsItem { display:grid; grid-template-columns:2rem minmax(0,1.05fr) minmax(0,1.5fr) 9.5rem; gap:var(--row-gap); align-items:start; min-width:0; padding-block:var(--row-padding); border-bottom:1px solid var(--color-line); scroll-margin-top:calc(var(--header-height) + 1rem); }
+.projectsNumber[id] { scroll-margin-top:calc(var(--header-height) + var(--row-padding) + 1rem); }
 .projectsNumber { display:inline-flex; align-items:center; justify-content:center; width:1.8rem; height:1.8rem; font: .75rem var(--font-mono); color:var(--color-muted); border-radius:50%; transition:background-color var(--duration-fast),color var(--duration-fast); }
 .projectsItem:hover .projectsNumber,.projectsItem:focus-within .projectsNumber { color:var(--color-ink); background:var(--color-accent); }
 .projectsTitleGroup { min-width:0; }

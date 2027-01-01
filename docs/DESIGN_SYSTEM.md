@@ -11,7 +11,7 @@ Warm white paper, dark ink, editorial Chinese typography and restrained lime acc
 
 All five projects have equal status and appear in one single-column editorial directory. On desktop each row aligns its sequence number, canonical English project name, Chinese positioning and introduction, characteristics, status and links into readable columns. On narrow screens those fields stack in the same order without horizontal scrolling. Project names remain canonical English; Chinese copy supplies context.
 
-The directory contains `tft-trait-atlas`, `ai-now`, `swordshield-notes`, `Reelink` and `comment-vision-claw`. A project may include its own small decorative brand icon beside its title; this does not change the directory grid or create a featured tier. It has no screenshots, source disclosure expansion or dark TFT panel. TFT keeps a small page-level experience button and a real native dialog.
+The directory contains `tft-trait-atlas`, `ai昨日`, `swordshield-notes`, `Reelink` and `comment-vision-claw`. A project may include its own small decorative brand icon beside its title; this does not change the directory grid or create a featured tier. It has no screenshots, source disclosure expansion or dark TFT panel. TFT keeps a small page-level experience button and a real native dialog.
 
 ## Interaction and accessibility
 

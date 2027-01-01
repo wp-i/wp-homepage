@@ -57,7 +57,7 @@ function ProjectDemo({ project }: Pick<ProjectProps, 'project'>) {
 function ProjectEntry({ project, position }: ProjectProps) {
   return (
     <article className={styles.projectsItem} id={project.slug} data-platform={project.platform}>
-      <span className={styles.projectsNumber} aria-hidden="true">{String(position + 1).padStart(2, '0')}</span>
+      <span id={project.legacySlug} className={styles.projectsNumber} aria-hidden="true">{String(position + 1).padStart(2, '0')}</span>
       <header className={styles.projectsTitleGroup}>
         <h3>
           {project.icon && <img className={styles.projectsIcon} src={`${import.meta.env.BASE_URL}${project.icon}`} width="28" height="28" alt="" loading="lazy" decoding="async" />}

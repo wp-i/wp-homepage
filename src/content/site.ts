@@ -1,6 +1,7 @@
 export type SectionId = 'top' | 'work';
 export type Project = {
   readonly slug: string;
+  readonly legacySlug?: string;
   readonly title: string;
   readonly chineseTitle: string;
   readonly icon?: string;
@@ -32,16 +33,16 @@ const projects: readonly Project[] = [
     facts: ['多枚纹章一起算', '点选弈子匹配合奏', '最多复制 10 名弈子'],
   },
   {
-    slug: 'ai-now', title: 'ai-now', chineseTitle: 'AI 作品体验馆',
+    slug: 'ai-yesterday', legacySlug: 'ai-now', title: 'ai昨日', chineseTitle: 'AI 作品体验馆',
     category: '网页 × AI 科普', status: '可在线浏览',
     hook: '两段过肩摔，停在第 6.2 秒。',
     description: '同一句指令拍过肩摔，停在第 6.2 秒，看可灵 4.5 和 MAGI-2 谁先落水。再看 MAGI-2.5 怎么只重拍吃面戏的最后 8 秒。',
     insight: '跳到可灵动画的第 6 秒，逐帧看剑客躲开巨刃。也可以对照 ChatGPT Skydive 的五项计时，自己试做一道读表题。',
     boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
-    reviewedAt: '2026-12-31', sourceUrl: 'https://github.com/wp-i/ai-now',
+    reviewedAt: '2027-01-01', sourceUrl: 'https://github.com/wp-i/ai-yesterday',
     links: [
-      { label: '浏览网站', href: 'https://ai-now-cn-261113.wp9617.chatgpt.site/', primary: true },
-      { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-now' },
+      { label: '浏览网站', href: 'https://ai-yesterday.wp9617.chatgpt.site/', primary: true },
+      { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-yesterday' },
     ],
     facts: ['双片同步播放', '千问透明图换底色', 'Skydive 读表题'],
   },
