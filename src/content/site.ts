@@ -35,16 +35,16 @@ const projects: readonly Project[] = [
   {
     slug: 'ai-yesterday', legacySlug: 'ai-now', title: 'ai昨日', chineseTitle: 'AI 作品体验馆',
     category: '网页 × AI 科普', status: '可在线浏览',
-    hook: '两段过肩摔，停在第 6.2 秒。',
-    description: '同一句指令拍过肩摔，停在第 6.2 秒，看可灵 4.5 和 MAGI-2 谁先落水。再看 MAGI-2.5 怎么只重拍吃面戏的最后 8 秒。',
-    insight: '跳到可灵动画的第 6 秒，逐帧看剑客躲开巨刃。也可以对照 ChatGPT Skydive 的五项计时，自己试做一道读表题。',
-    boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
-    reviewedAt: '2027-01-01', sourceUrl: 'https://github.com/wp-i/ai-yesterday',
+    hook: '短片、音乐和互动网页。',
+    description: '收录短片、图像、音乐和互动作品，附作者与原作链接。模型动态可按时间、厂商和用途筛选。',
+    insight: '动画可逐帧播放，音乐可在同一进度切换编曲，部分网页作品支持站内操作。',
+    boundary: '部分原片在作者网站播放。部分互动场景需要浏览器支持 WebGL 2。',
+    reviewedAt: '2027-01-02', sourceUrl: 'https://github.com/wp-i/ai-yesterday',
     links: [
       { label: '浏览网站', href: 'https://ai-yesterday.wp9617.chatgpt.site/', primary: true },
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-yesterday' },
     ],
-    facts: ['双片同步播放', '千问透明图换底色', 'Skydive 读表题'],
+    facts: ['逐帧播放', '编曲切换', '模型动态'],
   },
   {
     slug: 'swordshield-notes', title: 'Task Board', chineseTitle: '任务板', icon: 'projects/swordshield-notes.png', platform: 'windows',
