@@ -10,7 +10,7 @@ type ProjectProps = {
 
 function ProjectLinks({ project }: Pick<ProjectProps, 'project'>) {
   return (
-    <div aria-label={`${project.title} 相关链接`} className={`${styles.projectsLinks}${project.platform === 'windows' ? ` ${styles.projectsWindowsLinks}` : ''}`}>
+    <div role="group" aria-label={`${project.title} 相关链接`} className={`${styles.projectsLinks}${project.platform === 'windows' ? ` ${styles.projectsWindowsLinks}` : ''}`}>
       {project.links.map((link) => (
         <a
           className={link.primary ? styles.projectsLinkPrimary : styles.projectsLink}

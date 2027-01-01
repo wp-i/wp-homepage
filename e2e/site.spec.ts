@@ -9,13 +9,18 @@ test('renders the redesigned portfolio contract', async ({ page }) => {
   await expect(page.locator('#contact, a[href="#contact"]')).toHaveCount(0);
   const projects = page.locator('#work article');
   await expect(projects).toHaveCount(5);
-  await expect(projects.locator('h3')).toHaveText(['tft-trait-atlas', 'ai昨日', 'swordshield-notes', 'Reelink', 'comment-vision-claw']);
+  await expect(projects.locator('h3')).toHaveText(['tft-trait-atlas', 'ai昨日', 'Task Board', 'Reelink', 'comment-vision-claw']);
   await expect(page.getByRole('heading', { name: /精选作品|更多项目/ })).toHaveCount(0);
   for (const title of ['tft-trait-atlas', 'comment-vision-claw',
-    'swordshield-notes', 'Reelink', 'ai昨日']) {
+    'Task Board', 'Reelink', 'ai昨日']) {
     await expect(page.getByRole('heading', { level: 3, name: title })).toBeVisible();
   }
-  await expect(page.getByText('早期版本', { exact: true })).toBeVisible();
+  const board = page.locator('#swordshield-notes');
+  await expect(board.getByText('任务板', { exact: true })).toBeVisible();
+  await expect(board.getByText('0.2.0 · 可从源码构建', { exact: true })).toBeVisible();
+  await expect(board).toContainText('Alt+E');
+  await expect(board.getByRole('group', { name: 'Task Board 相关链接' }).getByRole('link')).toHaveCount(2);
+  await expect(board).not.toContainText('剑盾');
   const reelink = page.locator('#reelink');
   await expect(reelink.getByText('0.2.6 · 可从源码构建', { exact: true })).toBeVisible();
   await expect(reelink).toContainText('Alt+Q');
