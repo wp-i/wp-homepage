@@ -35,7 +35,7 @@ const projects: readonly Project[] = [
     slug: 'ai-now', title: 'ai-now', chineseTitle: 'AI 作品体验馆',
     category: '网页 × AI 科普', status: '可在线浏览',
     hook: '两段过肩摔，停在第 6.2 秒。',
-    description: '同一句指令，可灵 4.5 和 MAGI-2 谁先把人摔进水里？再看 MAGI-2.5 的红蝶广告，给千问生成的透明水滴换底色。',
+    description: '同一句指令拍过肩摔，停在第 6.2 秒，看可灵 4.5 和 MAGI-2 谁先落水。再看 MAGI-2.5 怎么只重拍吃面戏的最后 8 秒。',
     insight: '跳到可灵动画的第 6 秒，逐帧看剑客躲开巨刃。也可以对照 ChatGPT Skydive 的五项计时，自己试做一道读表题。',
     boundary: '案例由人工核对后发布。单件成果说明这次做到了什么，重试成本和稳定性以作者公开的信息为准。',
     reviewedAt: '2026-12-31', sourceUrl: 'https://github.com/wp-i/ai-now',
@@ -43,7 +43,7 @@ const projects: readonly Project[] = [
       { label: '浏览网站', href: 'https://ai-now-cn-261113.wp9617.chatgpt.site/', primary: true },
       { label: 'GitHub 源码', href: 'https://github.com/wp-i/ai-now' },
     ],
-    facts: ['原片定位与逐帧对照', '互动网页与游戏', '搜索模型动态'],
+    facts: ['双片同步播放', '千问透明图换底色', 'Skydive 读表题'],
   },
   {
     slug: 'swordshield-notes', title: 'swordshield-notes', chineseTitle: '剑盾纪事', icon: 'projects/swordshield-notes.png', platform: 'windows',
